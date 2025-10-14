@@ -1,0 +1,10 @@
+// create an environment
+python3 -m venv name_of_environment
+
+//activate
+
+source name_of_environment/bin/activate
+
+//deactivate
+
+deactivate name_of_environment
